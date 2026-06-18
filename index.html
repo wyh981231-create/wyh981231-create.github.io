@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuhao Wang - Academic & Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased leading-relaxed">
+
+    <!-- Top Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <a href="#" class="flex-shrink-0 flex items-center font-bold text-xl text-indigo-600">
+                        Yuhao Wang
+                    </a>
+                </div>
+                <div class="hidden sm:flex sm:space-x-8 sm:items-center">
+                    <a href="#about" class="border-transparent text-slate-500 hover:border-indigo-500 hover:text-slate-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">About</a>
+                    <a href="#experience" class="border-transparent text-slate-500 hover:border-indigo-500 hover:text-slate-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Experience</a>
+                    <a href="#research" class="border-transparent text-slate-500 hover:border-indigo-500 hover:text-slate-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Research</a>
+                    <a href="#publications" class="border-transparent text-slate-500 hover:border-indigo-500 hover:text-slate-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Publications</a>
+                    <a href="#awards" class="border-transparent text-slate-500 hover:border-indigo-500 hover:text-slate-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Awards</a>
+                    <a href="#service" class="border-transparent text-slate-500 hover:border-indigo-500 hover:text-slate-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Service</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="flex items-center sm:hidden">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-slate-500 hover:bg-slate-100 focus:outline-none" aria-expanded="false">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu, show/hide based on menu state. -->
+        <div class="hidden sm:hidden bg-white border-b border-slate-200" id="mobile-menu">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="#about" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-slate-600 hover:bg-slate-50 hover:border-indigo-500 hover:text-slate-800">About</a>
+                <a href="#experience" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-slate-600 hover:bg-slate-50 hover:border-indigo-500 hover:text-slate-800">Experience</a>
+                <a href="#research" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-slate-600 hover:bg-slate-50 hover:border-indigo-500 hover:text-slate-800">Research</a>
+                <a href="#publications" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-slate-600 hover:bg-slate-50 hover:border-indigo-500 hover:text-slate-800">Publications</a>
+                <a href="#awards" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-slate-600 hover:bg-slate-50 hover:border-indigo-500 hover:text-slate-800">Awards</a>
+                <a href="#service" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-slate-600 hover:bg-slate-50 hover:border-indigo-500 hover:text-slate-800">Service</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Left Sidebar (Profile Info) -->
+            <div class="space-y-6">
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 text-center shadow-sm">
+                    <div class="relative w-40 h-40 mx-auto rounded-full overflow-hidden bg-slate-200 border-4 border-white shadow-md">
+                        <!-- Profile Placeholder -->
+                        <div class="absolute inset-0 flex items-center justify-center text-slate-400">
+                            <i class="fa-solid fa-user text-6xl"></i>
+                        </div>
+                    </div>
+                    <h1 class="mt-4 text-2xl font-bold text-slate-900">Yuhao Wang</h1>
+                    <p class="text-indigo-600 text-sm font-semibold mt-1">Software Engineer, YouTube Autoplay</p>
+                    <p class="text-slate-500 text-xs">Google LLC</p>
+                    <p class="text-slate-500 text-sm mt-2">Ph.D. in Operations Research (Georgia Tech)</p>
+
+                    <div class="flex justify-center space-x-4 mt-6">
+                        <a href="https://scholar.google.com/citations?user=alBa2x8AAAAJ&hl=en" target="_blank" class="text-slate-400 hover:text-indigo-600 transition-colors" title="Google Scholar">
+                            <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                        </a>
+                        <a href="mailto:yuhaowang@gatech.edu" class="text-slate-400 hover:text-indigo-600 transition-colors" title="Georgia Tech Email">
+                            <i class="fa-solid fa-envelope text-2xl"></i>
+                        </a>
+                        <a href="mailto:wangyuhao@google.com" class="text-slate-400 hover:text-indigo-600 transition-colors" title="Google Email">
+                            <i class="fa-solid fa-briefcase text-2xl"></i>
+                        </a>
+                        <a href="https://github.com/wyh981231-create" target="_blank" class="text-slate-400 hover:text-indigo-600 transition-colors" title="GitHub">
+                            <i class="fa-brands fa-github text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact & Info Card -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+                    <h3 class="font-semibold text-slate-900 border-b border-slate-100 pb-2">Information</h3>
+                    <div class="flex items-start space-x-3 text-sm text-slate-600">
+                        <i class="fa-solid fa-location-dot mt-1 text-slate-400 w-5 text-center"></i>
+                        <span>Mountain View, CA, USA</span>
+                    </div>
+                    <div class="flex items-start space-x-3 text-sm text-slate-600">
+                        <i class="fa-solid fa-building-columns mt-1 text-slate-400 w-5 text-center"></i>
+                        <span>Georgia Institute of Technology</span>
+                    </div>
+                    <div class="flex items-start space-x-3 text-sm text-slate-600">
+                        <i class="fa-solid fa-graduation-cap mt-1 text-slate-400 w-5 text-center"></i>
+                        <span>B.S. Nanjing University</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Main Content Area -->
+            <div class="md:col-span-2 space-y-10">
+                
+                <!-- About Me -->
+                <section id="about" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-4">
+                    <h2 class="text-2xl font-bold text-slate-950">About Me</h2>
+                    <p class="text-slate-600">
+                        I am currently a Software Engineer on the <strong>YouTube Autoplay Team</strong> at Google in Mountain View, CA, focusing on the research, development, and enhancement of advanced machine learning-based recommendation systems. 
+                    </p>
+                    <p class="text-slate-600">
+                        I completed my Ph.D. in Operations Research at the <strong>Georgia Institute of Technology</strong> (2021 - 2026), where I was advised by Professor <a href="#" class="text-indigo-600 hover:underline">Enlu Zhou</a>. My doctoral research centered on developing data-driven optimization and reinforcement learning frameworks to improve decision-making in uncertain and complex systems. I obtained my B.S. in Computational Mathematics from <strong>Nanjing University</strong> in 2021.
+                    </p>
+                    
+                    <div class="pt-4">
+                        <h3 class="font-semibold text-slate-900 mb-3">Research Interests</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full border border-indigo-100">Reinforcement Learning</span>
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full border border-indigo-100">Simulation Optimization</span>
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full border border-indigo-100">Decision Making under Parameter Uncertainty</span>
+                            <span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-semibold rounded-full border border-indigo-100">Markov Decision Process (MDP)</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Experience -->
+                <section id="experience" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-6">
+                    <h2 class="text-2xl font-bold text-slate-950">Professional Experience</h2>
+                    
+                    <div class="space-y-8">
+                        <!-- Experience Item 1 -->
+                        <div class="relative pl-6 border-l-2 border-indigo-100 space-y-1">
+                            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-indigo-600 border-4 border-white"></div>
+                            <div class="flex justify-between items-start text-sm">
+                                <span class="font-semibold text-slate-900 text-base">Software Engineer</span>
+                                <span class="text-slate-500 bg-slate-100 px-2 py-0.5 rounded text-xs">June 2026 - Present</span>
+                            </div>
+                            <p class="text-indigo-600 font-medium text-sm">YouTube Autoplay Team, Google LLC — Mountain View, CA</p>
+                            <ul class="list-disc pl-5 text-slate-600 text-sm mt-2 space-y-1">
+                                <li>Design, develop, test, and deploy critical software solutions for YouTube's viewer recommendation algorithms.</li>
+                                <li>Research and develop advanced machine learning systems to personalize video sequences and improve user engagement.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Experience Item 2 -->
+                        <div class="relative pl-6 border-l-2 border-indigo-100 space-y-1">
+                            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 border-4 border-white"></div>
+                            <div class="flex justify-between items-start text-sm">
+                                <span class="font-semibold text-slate-900 text-base">Operations Research Scientist Intern</span>
+                                <span class="text-slate-500 bg-slate-100 px-2 py-0.5 rounded text-xs">May 2025 - August 2025</span>
+                            </div>
+                            <p class="text-indigo-600 font-medium text-sm">DoorDash Inc. — Sunnyvale, CA</p>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Applied advanced operations research algorithms to optimize delivery dispatching and logistics operations.
+                            </p>
+                        </div>
+
+                        <!-- Experience Item 3 -->
+                        <div class="relative pl-6 border-l-2 border-indigo-100 space-y-1">
+                            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 border-4 border-white"></div>
+                            <div class="flex justify-between items-start text-sm">
+                                <span class="font-semibold text-slate-900 text-base">Graduate Research Assistant</span>
+                                <span class="text-slate-500 bg-slate-100 px-2 py-0.5 rounded text-xs">August 2021 - June 2026</span>
+                            </div>
+                            <p class="text-indigo-600 font-medium text-sm">Georgia Institute of Technology — Atlanta, GA</p>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Researched simulation optimization, Bayesian optimal control, and risk-averse reinforcement learning.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Publications -->
+                <section id="publications" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-6">
+                    <h2 class="text-2xl font-bold text-slate-950">Publications & Preprints</h2>
+                    
+                    <div class="space-y-6">
+                        <h3 class="font-semibold text-slate-900 text-lg border-b border-slate-100 pb-2">Journal Papers</h3>
+                        <ul class="space-y-4 text-sm text-slate-600">
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Reusing Historical Trajectories in Natural Policy Gradient via Importance Sampling: Convergence and Convergence Rate</p>
+                                <p class="text-slate-500">Yifan Lin, <strong>Yuhao Wang (co-first author)</strong>, Enlu Zhou</p>
+                                <p class="text-xs text-indigo-600 font-semibold italic">Operations Research, 2025</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Ranking and Selection with Simultaneous Input Data Collection</p>
+                                <p class="text-slate-500"><strong>Yuhao Wang</strong>, Enlu Zhou</p>
+                                <p class="text-xs text-indigo-600 font-semibold italic">Naval Research Logistics, 2025</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Optimal Computing Budget Allocation for Data-driven Ranking and Selection</p>
+                                <p class="text-slate-500"><strong>Yuhao Wang</strong>, Enlu Zhou</p>
+                                <p class="text-xs text-indigo-600 font-semibold italic">INFORMS Journal on Optimization, 2024</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">
+                                    Episodic Bayesian optimal control with unknown randomness distributions
+                                </p>
+                                <p class="text-slate-500">Yuhao Wang, Enlu Zhou</p>
+                                <p class="text-xs text-indigo-600 font-semibold italic">Operations Research, 2023</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Contextual Ranking and Selection with Gaussian Processes and OCBA</p>
+                                <p class="text-slate-500">Sait Cakmak, <strong>Yuhao Wang</strong>, Siyang Gao, Enlu Zhou</p>
+                                <p class="text-xs text-indigo-600 font-semibold italic">ACM Transactions on Modeling and Computer Simulation, 2023</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Data-driven Ranking and Selection under Input Uncertainty</p>
+                                <p class="text-slate-500">Di Wu, <strong>Yuhao Wang</strong>, Enlu Zhou</p>
+                                <p class="text-xs text-indigo-600 font-semibold italic">Operations Research, 2022</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Risk-averse Contextual Multi-arm Bandit Problem with Linear Payoff</p>
+                                <p class="text-slate-500">Yifan Lin, <strong>Yuhao Wang (co-first author)</strong>, Enlu Zhou</p>
+                                <p class="text-xs text-indigo-600 font-semibold italic">Journal of Systems Science and Systems Engineering, 2022</p>
+                            </li>
+                        </ul>
+
+                        <h3 class="font-semibold text-slate-900 text-lg border-b border-slate-100 pb-2">Conference Papers</h3>
+                        <ul class="space-y-4 text-sm text-slate-600">
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Nested Denoising Diffusion Sampling for Global Optimization</p>
+                                <p class="text-slate-500">Yuhao Wang, Haowei Wang, Enlu Zhou, Szu Hui Ng</p>
+                                <p class="text-xs text-slate-500">Accepted by 2025 Winter Simulation Conference</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Selection of the Best System with an Optimized Continuous Variable</p>
+                                <p class="text-slate-500">Yuhao Wang, Seong-Hee Kim, Enlu Zhou</p>
+                                <p class="text-xs text-slate-500">2024 Winter Simulation Conference</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Bayesian Risk-Averse Q-Learning with Streaming Observations</p>
+                                <p class="text-slate-500">Yuhao Wang, Enlu Zhou</p>
+                                <p class="text-xs text-slate-500">NeurIPS 2023</p>
+                                <p class="text-xs text-amber-600 font-medium">Best Paper Award (Theoretical Track) - Runner-up (18th INFORMS DMDA Workshop)</p>
+                                <p class="text-xs text-amber-600 font-medium">2023 INFORMS Poster Competition - Finalist</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Input Data Collection Versus Simulation: Simultaneous Resource Allocation</p>
+                                <p class="text-slate-500">Yuhao Wang, Enlu Zhou</p>
+                                <p class="text-xs text-slate-500">Proceedings of the 2023 Winter Simulation Conference</p>
+                            </li>
+                            <li>
+                                <p class="text-slate-900 font-medium text-base">Fixed Budget Ranking and Selection with Streaming Input Data</p>
+                                <p class="text-slate-500">Yuhao Wang, Enlu Zhou</p>
+                                <p class="text-xs text-slate-500">Proceedings of the 2022 Winter Simulation Conference</p>
+                                <p class="text-xs text-amber-600 font-medium">Best Contributed Theoretical Paper - Winner</p>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Awards & Honors -->
+                <section id="awards" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-6">
+                    <h2 class="text-2xl font-bold text-slate-950">Awards & Honors</h2>
+                    <ul class="space-y-4 text-sm text-slate-600">
+                        <li class="flex justify-between items-start border-b border-slate-100 pb-2">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">Robert G. Sargent Simulation Scholarship</h4>
+                                <p class="text-slate-500">INFORMS</p>
+                            </div>
+                            <span class="text-slate-400 font-medium text-xs">2025</span>
+                        </li>
+                        <li class="flex justify-between items-start border-b border-slate-100 pb-2">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">Ed Iacobucci Research Excellence Award</h4>
+                                <p class="text-slate-500">Georgia Institute of Technology</p>
+                            </div>
+                            <span class="text-slate-400 font-medium text-xs">2025</span>
+                        </li>
+                        <li class="flex justify-between items-start border-b border-slate-100 pb-2">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">Best Paper Award (Theoretical Track) - Runner-up</h4>
+                                <p class="text-slate-500">18th INFORMS DMDA Workshop</p>
+                            </div>
+                            <span class="text-slate-400 font-medium text-xs">2023</span>
+                        </li>
+                        <li class="flex justify-between items-start border-b border-slate-100 pb-2">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">Best Poster Award - Finalist</h4>
+                                <p class="text-slate-500">INFORMS Poster Competition</p>
+                            </div>
+                            <span class="text-slate-400 font-medium text-xs">2023</span>
+                        </li>
+                        <li class="flex justify-between items-start border-b border-slate-100 pb-2">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">Best Contributed Theoretical Paper - Winner</h4>
+                                <p class="text-slate-500">Winter Simulation Conference (WSC)</p>
+                            </div>
+                            <span class="text-slate-400 font-medium text-xs">2022</span>
+                        </li>
+                        <li class="flex justify-between items-start border-b border-slate-100 pb-2">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">H. Milton Stewart Fellowship</h4>
+                                <p class="text-slate-500">Georgia Institute of Technology</p>
+                            </div>
+                            <span class="text-slate-400 font-medium text-xs">2021</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Research Presentations -->
+                <section id="presentations" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-6">
+                    <h2 class="text-2xl font-bold text-slate-950">Research Presentations</h2>
+                    <ul class="space-y-4 text-sm text-slate-600">
+                        <li class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 w-2 h-2 rounded-full bg-indigo-500"></div>
+                            <strong>"Bayesian Risk-Averse Reinforcement Learning"</strong> — International Symposium on Mathematical Programming (ISMP), 2024.
+                        </li>
+                        <li class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 w-2 h-2 rounded-full bg-indigo-500"></div>
+                            <strong>"Input Data Collection Versus Simulation: Simultaneous Resource Allocation"</strong> — Winter Simulation Conference, 2023.
+                        </li>
+                        <li class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 w-2 h-2 rounded-full bg-indigo-500"></div>
+                            <strong>"Bayesian Risk-Averse Q-Learning with Streaming Observations"</strong>:
+                            <ul class="list-disc pl-5 mt-1 text-xs space-y-0.5">
+                                <li>Poster presentation at 2023 ICML workshop: PAC-Bayes Meets Interactive Learning</li>
+                                <li>Invited talk at 2023 INFORMS Annual Meeting</li>
+                                <li>Finalist presentation at 18th INFORMS DMDA workshop</li>
+                                <li>Poster presentation at NeurIPS, 2023</li>
+                            </ul>
+                        </li>
+                        <li class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 w-2 h-2 rounded-full bg-indigo-500"></div>
+                            <strong>"Data-driven Optimal Computing Budget Allocation"</strong> — Invited talk at 2022 INFORMS Annual Meeting.
+                        </li>
+                        <li class="relative pl-5">
+                            <div class="absolute left-0 top-1.5 w-2 h-2 rounded-full bg-indigo-500"></div>
+                            <strong>"Fixed Budget Ranking and Selection with Streaming Input Data"</strong> — Winter Simulation Conference, 2022.
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Teaching -->
+                <section id="teaching" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-6">
+                    <h2 class="text-2xl font-bold text-slate-950">Teaching Experience</h2>
+                    <div class="space-y-4 text-sm text-slate-600">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">ISYE 6832: Simulation Theory-Method</h4>
+                                <p class="text-indigo-600 text-xs">Teaching Assistant, Georgia Institute of Technology</p>
+                            </div>
+                            <span class="text-slate-400 text-xs">Jan 2025 - May 2025</span>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">ISYE 3133: Engineering Optimization</h4>
+                                <p class="text-indigo-600 text-xs">Teaching Assistant, Georgia Institute of Technology</p>
+                            </div>
+                            <span class="text-slate-400 text-xs">August 2021 - December 2022</span>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-semibold text-slate-900">ISYE 3232: Stochastic Manufacturing & Service Systems</h4>
+                                <p class="text-indigo-600 text-xs">Teaching Assistant, Georgia Institute of Technology</p>
+                            </div>
+                            <span class="text-slate-400 text-xs">January 2022 - May 2022</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Service -->
+                <section id="service" class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-6">
+                    <h2 class="text-2xl font-bold text-slate-950">Professional Service</h2>
+                    
+                    <div class="space-y-3">
+                        <p class="text-slate-600 text-sm">
+                            I regularly serve as a reviewer for leading journals and conferences in optimization, simulation, and machine learning:
+                        </p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-slate-600 font-medium">
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-green-500 text-xs"></i>
+                                <span>European Journal of Operations Research (EJOR)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-green-500 text-xs"></i>
+                                <span>Journal of Simulation (JOS)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-green-500 text-xs"></i>
+                                <span>Journal of Global Optimization (JOGO)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-green-500 text-xs"></i>
+                                <span>Production and Operations Management (POM)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-green-500 text-xs"></i>
+                                <span>NeurIPS (Conference)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-green-500 text-xs"></i>
+                                <span>Winter Simulation Conference (WSC)</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-20 py-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-slate-500 text-sm">
+            <p>&copy; 2026 Yuhao Wang. All rights reserved.</p>
+            <p class="mt-1">Built with Tailwind CSS & hosted on GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
